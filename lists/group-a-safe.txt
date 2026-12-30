@@ -1,0 +1,12 @@
+# Group A: safe junk, unused on a TV. Read the README first.
+com.android.phasebeam
+com.android.wallpaper.livepicker
+com.android.soundrecorder
+com.android.deskclock
+com.android.browser
+com.android.exchange
+com.android.smspush
+com.android.providers.telephony
+com.ecloud.eshare.server
+com.ecloud.emedia
+com.screen.mirroring.tv.cast.remote

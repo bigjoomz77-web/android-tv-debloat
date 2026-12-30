@@ -1,0 +1,4 @@
+# OTA update apps. The factory OTA server is unreachable, so there is no other update path.
+# Only hide these if your TV cannot reach its update server anyway.
+com.cvte.otaupdate
+com.droidlogic.otaupgrade

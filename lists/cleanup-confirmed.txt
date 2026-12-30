@@ -1,0 +1,8 @@
+# Leftover /sdcard folders to delete after hiding the apps above.
+# clean-storage.sh refuses any folder whose app is not hidden.
+/sdcard/Android/data/com.spotify.music
+/sdcard/EShare
+/sdcard/Android/data/com.google.android.apps.youtube.music
+/sdcard/Android/data/com.amazon.avod.thirdpartyclient
+/sdcard/Android/data/au.com.stan.and
+/sdcard/Android/data/com.android.browser

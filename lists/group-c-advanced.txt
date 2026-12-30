@@ -1,0 +1,5 @@
+# Group C: advanced. Breaks Play Store and Google apps. Use only for local-media use.
+com.google.android.gms
+com.google.android.gsf
+com.google.android.gsf.login
+com.android.vending

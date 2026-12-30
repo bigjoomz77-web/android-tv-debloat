@@ -1,0 +1,8 @@
+# Group B: streaming apps and the PPPoE dialer, as applied on the test TV.
+# Remove any line for an app you want to keep. Bluetooth and YouTube were kept.
+com.google.android.apps.youtube.music
+com.spotify.music
+com.amazon.avod.thirdpartyclient
+com.cbs.ca
+au.com.stan.and
+com.droidlogic.PPPoE

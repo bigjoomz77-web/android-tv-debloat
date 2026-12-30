@@ -1,0 +1,4 @@
+# Netflix (system app): hide with disable-packages.sh (reversible).
+# Phone YouTube is not here: it was uninstalled with "pm uninstall" on the test TV.
+# It cannot be restored by restore-original.sh. Back up the APK first if you plan to uninstall.
+com.netflix.mediaclient

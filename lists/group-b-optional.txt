@@ -1,0 +1,7 @@
+# Group B: optional. Remove any line for an app you want to keep.
+com.spotify.music
+com.amazon.avod.thirdpartyclient
+com.cbs.ca
+au.com.stan.and
+com.google.android.apps.youtube.music
+com.android.bluetooth
