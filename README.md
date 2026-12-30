@@ -7,6 +7,8 @@ Safe, reversible debloat scripts for old Android TVs and TV boxes, controlled ov
 - A snapshot of the original package state is saved first, so `restore-original.sh` can put everything back.
 
 Tested on an Amlogic S905_5 TV box (CVTE firmware, Android 5.1.1, 833 MB RAM, 4.8 GB data).
+
+The scripts were only tested on this Amlogic S905_5 Android 5.1.1 box. Other TVs may need different package names or commands.
 Android 5.1 does not allow the ADB shell to run `pm disable-user` (`SecurityException`), so the scripts use `pm hide` instead.
 `docs/case-study.md` has the full story and measurements.
 
@@ -23,7 +25,6 @@ Android 5.1 does not allow the ADB shell to run `pm disable-user` (`SecurityExce
 ```bash
 git clone https://github.com/bigjoomz77-web/android-tv-debloat.git
 cd android-tv-debloat
-chmod +x *.sh
 ```
 
 Set the TV address once in `config.sh`, or pass it for each run:
